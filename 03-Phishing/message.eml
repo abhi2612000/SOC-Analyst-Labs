@@ -1,0 +1,9 @@
+From: Payroll <payroll@company.example>
+Reply-To: billing@outside.example
+To: analyst@company.example
+Subject: Urgent salary bank change
+Authentication-Results: mx.company.example; spf=fail; dkim=none; dmarc=fail
+Received: from mail.outside.example ([203.0.113.40]) by mx.company.example
+Content-Type: text/plain
+
+Change the salary payment details today. Confirm at https://outside.example/update
