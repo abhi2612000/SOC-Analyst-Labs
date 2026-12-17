@@ -1,0 +1,12 @@
+time,host,user,src,result
+09:00:00,DC01,alex,192.0.2.4,failure
+09:00:10,DC01,alex,192.0.2.4,failure
+09:00:20,DC01,alex,192.0.2.4,failure
+09:00:30,DC01,alex,192.0.2.9,success
+09:01:00,DC01,alex,192.0.2.4,success
+09:04:00,ubuntu,sam,198.51.100.7,failure
+09:04:12,ubuntu,sam,198.51.100.7,success
+09:05:00,ubuntu,lea,198.51.100.8,failure
+09:05:10,ubuntu,lea,198.51.100.8,failure
+09:05:20,ubuntu,lea,198.51.100.8,failure
+09:05:30,ubuntu,lea,198.51.100.8,success
