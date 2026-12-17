@@ -1,0 +1,6 @@
+time,source,host,guid,image,destination,port,detail
+09:07:00,process,WS01,P1,WINWORD.EXE,-,-,explorer.exe
+09:07:05,process,WS01,P2,powershell.exe,-,-,WINWORD.EXE
+09:07:06,connect,WS01,P2,powershell.exe,203.0.113.55,443,outbound
+09:07:07,ids,WS01,-,-,203.0.113.55,443,lab watchlist
+09:07:08,connect,WS02,P2,powershell.exe,203.0.113.55,443,control
