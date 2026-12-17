@@ -1,0 +1,6 @@
+| inputlookup soc_auth.csv
+| eval _time=strptime("2026-01-01 ".time,"%Y-%m-%d %H:%M:%S")
+| sort 0 _time
+| streamstats time_window=5m count(eval(result="failure")) as failures by host user src
+| where result="success" AND failures>=3
+| table time host user src failures
