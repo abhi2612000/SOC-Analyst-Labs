@@ -1,0 +1,6 @@
+09:04:00 ubuntu sshd[12]: Failed password for sam from 198.51.100.7 port 5022 ssh2
+09:04:12 ubuntu sshd[13]: Accepted password for sam from 198.51.100.7 port 5023 ssh2
+09:05:00 ubuntu sshd[14]: Failed password for lea from 198.51.100.8 port 5024 ssh2
+09:05:10 ubuntu sshd[15]: Failed password for lea from 198.51.100.8 port 5025 ssh2
+09:05:20 ubuntu sshd[16]: Failed password for lea from 198.51.100.8 port 5026 ssh2
+09:05:30 ubuntu sshd[17]: Accepted password for lea from 198.51.100.8 port 5027 ssh2
